@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>特定商取引法に基づく表記 | 赤松健太</title>
+  <meta name="description" content="赤松健太が運営するサービスの特定商取引法に基づく表記。">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg-primary: #0f0f1a;
+      --bg-secondary: #1a1a2e;
+      --bg-card: #1e1e35;
+      --accent: #6366f1;
+      --accent-light: #818cf8;
+      --accent-soft: rgba(99, 102, 241, 0.1);
+      --text-primary: #f0f0f8;
+      --text-secondary: #a0a0c0;
+      --text-muted: #6060a0;
+      --border: rgba(255, 255, 255, 0.06);
+      --border-accent: rgba(99, 102, 241, 0.3);
+      --radius: 12px;
+    }
+
+    body {
+      font-family: 'Noto Sans JP', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    header {
+      background: rgba(15, 15, 26, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+
+    .logo span {
+      color: var(--accent-light);
+    }
+
+    .back-link {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.2s;
+    }
+
+    .back-link:hover {
+      color: var(--accent-light);
+    }
+
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+    }
+
+    .page-title {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 8px;
+    }
+
+    .page-date {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .page-lead {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      margin-bottom: 48px;
+      padding: 16px 20px;
+      background: var(--accent-soft);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius);
+    }
+
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin: 48px 0 20px;
+      padding-left: 14px;
+      border-left: 3px solid var(--accent);
+    }
+
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 32px;
+    }
+
+    .info-table tr {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .info-table tr:first-child {
+      border-top: 1px solid var(--border);
+    }
+
+    .info-table th {
+      text-align: left;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      padding: 14px 20px 14px 0;
+      width: 34%;
+      vertical-align: top;
+      letter-spacing: 0.02em;
+    }
+
+    .info-table td {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      padding: 14px 0;
+      line-height: 1.75;
+    }
+
+    .placeholder {
+      color: var(--accent-light);
+      font-style: italic;
+    }
+
+    .note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    footer {
+      background: var(--bg-secondary);
+      border-top: 1px solid var(--border);
+      margin-top: 64px;
+    }
+
+    .footer-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 32px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-copy {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .footer-nav {
+      display: flex;
+      gap: 20px;
+    }
+
+    .footer-nav a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.8rem;
+      transition: color 0.2s;
+    }
+
+    .footer-nav a:hover {
+      color: var(--accent-light);
+    }
+
+    @media (max-width: 600px) {
+      .info-table th {
+        width: 42%;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="/" class="logo">赤松健太 <span>/ Kenta Akamatsu</span></a>
+      <a href="/" class="back-link">← トップページへ戻る</a>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="page-title">特定商取引法に基づく表記</h1>
+    <p class="page-date">最終更新：2026年3月13日</p>
+    <p class="page-lead">
+      特定商取引法（第11条）に基づき、以下に販売事業者情報を記載します。
+    </p>
+
+    <!-- 販売事業者情報 -->
+    <h2 class="section-title">販売事業者情報</h2>
+    <table class="info-table">
+      <tr>
+        <th>販売事業者名</th>
+        <td>赤松健太</td>
+      </tr>
+      <tr>
+        <th>代表者名</th>
+        <td>赤松健太</td>
+      </tr>
+      <tr>
+        <th>所在地</th>
+        <td>
+          <span class="placeholder">[要設定]</span>
+          <p class="note">※ 請求があった場合には遅滞なく開示いたします</p>
+        </td>
+      </tr>
+      <tr>
+        <th>電話番号</th>
+        <td>
+          <span class="placeholder">[要設定]</span>
+          <p class="note">※ 請求があった場合には遅滞なく開示いたします</p>
+        </td>
+      </tr>
+      <tr>
+        <th>メールアドレス</th>
+        <td><span class="placeholder">[要設定]</span></td>
+      </tr>
+    </table>
+
+    <!-- 販売価格 -->
+    <h2 class="section-title">販売価格・料金</h2>
+    <table class="info-table">
+      <tr>
+        <th>Replike（リプライク）</th>
+        <td>
+          Free：無料（月30件まで）<br>
+          Starter：4,980円/月（月300件）<br>
+          Pro：14,800円/月（月1,000件）<br>
+          Enterprise：要お問い合わせ
+          <p class="note">※ 全プラン税込価格。詳細はサービス公式サイトをご参照ください。</p>
+        </td>
+      </tr>
+      <tr>
+        <th>8週間ボディメイクプログラム</th>
+        <td>
+          販売価格はサービスページに表示されている金額（税込）
+          <p class="note">※ 価格は予告なく変更される場合があります。</p>
+        </td>
+      </tr>
+      <tr>
+        <th>Verus Concierge</th>
+        <td>
+          個別見積もり（要お問い合わせ）
+        </td>
+      </tr>
+    </table>
+
+    <!-- 支払方法 -->
+    <h2 class="section-title">支払方法・支払時期</h2>
+    <table class="info-table">
+      <tr>
+        <th>支払方法</th>
+        <td>
+          クレジットカード決済（Visa / Mastercard / American Express / JCB）<br>
+          その他、Stripeが提供する決済手段
+        </td>
+      </tr>
+      <tr>
+        <th>支払時期</th>
+        <td>
+          月次サブスクリプション：申込日より毎月自動課金<br>
+          年次サブスクリプション：申込日より毎年自動課金<br>
+          都度販売：購入手続き完了時
+        </td>
+      </tr>
+    </table>
+
+    <!-- サービス提供時期 -->
+    <h2 class="section-title">サービス提供時期</h2>
+    <table class="info-table">
+      <tr>
+        <th>デジタルコンテンツ・SaaS</th>
+        <td>決済完了後、即時利用可能</td>
+      </tr>
+      <tr>
+        <th>コンサルティング・B2Bサービス</th>
+        <td>契約締結後、別途合意した日程で提供開始</td>
+      </tr>
+    </table>
+
+    <!-- 返品・キャンセルポリシー -->
+    <h2 class="section-title">返品・キャンセルポリシー</h2>
+    <table class="info-table">
+      <tr>
+        <th>サブスクリプション</th>
+        <td>
+          マイページよりいつでも解約可能です。
+          解約後は当該請求期間の末日までサービスを利用できます。
+          当該期間の残日数に応じた日割り返金は行いません。
+        </td>
+      </tr>
+      <tr>
+        <th>デジタルコンテンツ</th>
+        <td>
+          商品の性質上、購入完了後の返品・返金はお断りしております。
+          ただし、当事業者の提供に明らかな瑕疵がある場合はこの限りではありません。
+        </td>
+      </tr>
+      <tr>
+        <th>不良・瑕疵の場合</th>
+        <td>
+          サービスに重大な瑕疵・不具合が認められた場合は、
+          メールにてご連絡ください。内容を確認の上、適切に対応いたします。
+        </td>
+      </tr>
+    </table>
+
+    <!-- 動作環境 -->
+    <h2 class="section-title">動作環境</h2>
+    <table class="info-table">
+      <tr>
+        <th>推奨ブラウザ</th>
+        <td>Google Chrome / Safari / Microsoft Edge / Firefox（各最新版）</td>
+      </tr>
+      <tr>
+        <th>推奨デバイス</th>
+        <td>PC / スマートフォン / タブレット（インターネット接続環境が必要）</td>
+      </tr>
+    </table>
+
+    <!-- お問い合わせ -->
+    <h2 class="section-title">お問い合わせ</h2>
+    <table class="info-table">
+      <tr>
+        <th>メールアドレス</th>
+        <td><span class="placeholder">[要設定]</span></td>
+      </tr>
+      <tr>
+        <th>受付時間</th>
+        <td>平日 10:00〜18:00（土日祝・年末年始を除く）</td>
+      </tr>
+      <tr>
+        <th>回答までの目安</th>
+        <td>3営業日以内</td>
+      </tr>
+    </table>
+
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p class="footer-copy">&copy; 2026 赤松健太 / Kenta Akamatsu. All rights reserved.</p>
+      <nav class="footer-nav">
+        <a href="/">トップ</a>
+        <a href="privacy.html">プライバシーポリシー</a>
+        <a href="terms.html">利用規約</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
